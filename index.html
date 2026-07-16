@@ -1,0 +1,1583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovation Computer Academy | Pune vs PCMC Expansion Report 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1a3a5c;
+            --primary-light: #1e4d7b;
+            --accent: #e8a817;
+            --accent-glow: #f0b840;
+            --bg: #f6f8fb;
+            --card-bg: #ffffff;
+            --text: #2c3e50;
+            --text-light: #5a6c7d;
+            --border: #e2e8f0;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --info: #3b82f6;
+            --pcmc-color: #0ea5e9;
+            --pune-color: #8b5cf6;
+            --gradient-hero: linear-gradient(135deg, #0f2b45 0%, #1a3a5c 30%, #1e4d7b 60%, #1a3a5c 100%);
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+            --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.06);
+            --shadow-xl: 0 20px 48px rgba(0, 0, 0, 0.16), 0 8px 16px rgba(0, 0, 0, 0.08);
+            --radius-sm: 8px;
+            --radius: 12px;
+            --radius-lg: 16px;
+            --radius-xl: 20px;
+            --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #eef2f7;
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ============ LOADING SCREEN ============ */
+        #loading-screen {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: #0f2b45;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        #loading-screen.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+        .loader-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 2px;
+            margin-bottom: 1.5rem;
+            animation: pulseText 1.8s ease-in-out infinite;
+        }
+        @keyframes pulseText {
+            0%,
+            100% {
+                opacity: 0.7;
+            }
+            50% {
+                opacity: 1;
+            }
+        }
+        .loader-bar-track {
+            width: 200px;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .loader-bar-fill {
+            height: 100%;
+            background: var(--accent);
+            border-radius: 10px;
+            animation: loadBar 1.6s ease-in-out infinite;
+            width: 30%;
+        }
+        @keyframes loadBar {
+            0% {
+                width: 10%;
+                margin-left: 0;
+            }
+            50% {
+                width: 60%;
+                margin-left: 20%;
+            }
+            100% {
+                width: 10%;
+                margin-left: 90%;
+            }
+        }
+
+        /* ============ HEADER / HERO ============ */
+        .hero {
+            background: var(--gradient-hero);
+            color: #fff;
+            padding: 2.5rem 2rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, rgba(232, 168, 23, 0.18) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -60px;
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero-content {
+            max-width: 1300px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+        }
+        .hero-left .badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 0.8rem;
+            backdrop-filter: blur(4px);
+        }
+        .hero-left h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.3rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            margin-bottom: 0.4rem;
+        }
+        .hero-left h1 span {
+            color: var(--accent);
+        }
+        .hero-left .subtitle {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.75);
+            font-weight: 400;
+        }
+        .hero-right {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .hero-stat {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: var(--radius);
+            padding: 1rem 1.4rem;
+            text-align: center;
+            backdrop-filter: blur(6px);
+            min-width: 90px;
+        }
+        .hero-stat .num {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--accent-glow);
+            line-height: 1;
+        }
+        .hero-stat .lbl {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-top: 0.3rem;
+        }
+        .confidential-strip {
+            text-align: center;
+            background: #0b1f33;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 0.5rem;
+            font-weight: 500;
+        }
+
+        /* ============ MAIN CONTAINER ============ */
+        .main-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 1.5rem 1.5rem 3rem;
+        }
+
+        /* ============ TAB NAVIGATION ============ */
+        .tab-nav-wrapper {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            margin-bottom: 1.8rem;
+            position: sticky;
+            top: 0.8rem;
+            z-index: 100;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        .tab-nav {
+            display: flex;
+            gap: 0;
+            padding: 0.35rem;
+            list-style: none;
+            min-width: max-content;
+        }
+        .tab-nav li {
+            flex-shrink: 0;
+        }
+        .tab-nav li button {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.3rem;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-light);
+            border-radius: var(--radius-sm);
+            transition: var(--transition);
+            white-space: nowrap;
+            position: relative;
+        }
+        .tab-nav li button i {
+            font-size: 0.9rem;
+            opacity: 0.7;
+            transition: var(--transition);
+        }
+        .tab-nav li button:hover {
+            color: var(--primary);
+            background: #f1f5f9;
+        }
+        .tab-nav li button.active {
+            color: #fff;
+            background: var(--primary);
+            box-shadow: var(--shadow-md);
+            font-weight: 600;
+        }
+        .tab-nav li button.active i {
+            opacity: 1;
+            color: var(--accent-glow);
+        }
+        .tab-nav li button .tab-badge {
+            font-size: 0.65rem;
+            background: var(--accent);
+            color: #000;
+            padding: 0.15rem 0.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        .tab-nav li button.active .tab-badge {
+            background: #fff;
+            color: var(--primary);
+        }
+
+        /* ============ TAB CONTENT ============ */
+        .tab-content-wrapper {
+            position: relative;
+        }
+        .tab-panel {
+            display: none;
+            animation: fadeSlideIn 0.4s ease;
+        }
+        .tab-panel.active {
+            display: block;
+        }
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ============ CARDS ============ */
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            padding: 1.8rem 2rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+        }
+        .card:hover {
+            box-shadow: var(--shadow-md);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            margin-bottom: 1.2rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid #f1f5f9;
+        }
+        .card-header .icon-circle {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+        .icon-blue {
+            background: #eff6ff;
+            color: #2563eb;
+        }
+        .icon-amber {
+            background: #fffbeb;
+            color: #d97706;
+        }
+        .icon-green {
+            background: #ecfdf5;
+            color: #059669;
+        }
+        .icon-purple {
+            background: #f5f3ff;
+            color: #7c3aed;
+        }
+        .icon-rose {
+            background: #fff1f2;
+            color: #e11d48;
+        }
+        .icon-teal {
+            background: #f0fdfa;
+            color: #0d9488;
+        }
+        .card-header h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: -0.3px;
+        }
+        .card-header .tag {
+            font-size: 0.7rem;
+            padding: 0.25rem 0.7rem;
+            border-radius: 50px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-left: auto;
+        }
+        .tag-recommended {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        .tag-premium {
+            background: #ede9fe;
+            color: #5b21b6;
+        }
+        .tag-emerging {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        /* ============ COMPARISON TABLE ============ */
+        .comparison-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            font-size: 0.88rem;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+        .comparison-table thead th {
+            background: var(--primary);
+            color: #fff;
+            padding: 0.9rem 1.2rem;
+            font-weight: 600;
+            text-align: left;
+            font-size: 0.85rem;
+            letter-spacing: 0.3px;
+        }
+        .comparison-table thead th:first-child {
+            border-radius: var(--radius-sm) 0 0 0;
+        }
+        .comparison-table thead th:last-child {
+            border-radius: 0 var(--radius-sm) 0 0;
+        }
+        .comparison-table tbody td {
+            padding: 0.85rem 1.2rem;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+        .comparison-table tbody tr:nth-child(even) {
+            background: #fafbfc;
+        }
+        .comparison-table tbody tr:hover {
+            background: #f1f5f9;
+        }
+        .comparison-table tbody tr:last-child td:first-child {
+            border-radius: 0 0 0 var(--radius-sm);
+        }
+        .comparison-table tbody tr:last-child td:last-child {
+            border-radius: 0 0 var(--radius-sm) 0;
+        }
+        .highlight-cell {
+            background: #fefce8 !important;
+            font-weight: 600;
+        }
+        .winner-dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            margin-right: 6px;
+        }
+        .winner-dot.pcmc {
+            background: var(--pcmc-color);
+        }
+        .winner-dot.pune {
+            background: var(--pune-color);
+        }
+
+        /* ============ METRIC CARDS GRID ============ */
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+        .metric-card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            padding: 1.4rem 1.6rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border);
+            text-align: center;
+            transition: var(--transition);
+        }
+        .metric-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        .metric-card .metric-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        .metric-card .metric-value {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+        }
+        .metric-card .metric-label {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            margin-top: 0.3rem;
+            font-weight: 500;
+        }
+        .metric-card.accent-border {
+            border-left: 4px solid var(--accent);
+        }
+
+        /* ============ RENT COMPARISON BAR ============ */
+        .rent-bar-container {
+            margin: 1rem 0;
+        }
+        .rent-bar-row {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.7rem;
+        }
+        .rent-bar-label {
+            width: 130px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            flex-shrink: 0;
+            text-align: right;
+        }
+        .rent-bar-track {
+            flex: 1;
+            height: 28px;
+            background: #eef2f7;
+            border-radius: 50px;
+            overflow: hidden;
+            position: relative;
+        }
+        .rent-bar-fill {
+            height: 100%;
+            border-radius: 50px;
+            transition: width 0.8s ease;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 10px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #fff;
+            min-width: 60px;
+        }
+        .rent-bar-fill.pcmc-fill {
+            background: linear-gradient(90deg, #0ea5e9, #38bdf8);
+        }
+        .rent-bar-fill.pune-fill {
+            background: linear-gradient(90deg, #8b5cf6, #a78bfa);
+        }
+
+        /* ============ MAP LINK BUTTONS ============ */
+        .map-link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.45rem 0.9rem;
+            border-radius: 50px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: 1px solid #d1d5db;
+            background: #fff;
+            color: #374151;
+            white-space: nowrap;
+        }
+        .map-link-btn:hover {
+            background: #f3f4f6;
+            border-color: #9ca3af;
+            box-shadow: var(--shadow-sm);
+        }
+        .map-link-btn i {
+            color: #ea4335;
+            font-size: 0.8rem;
+        }
+        .map-link-btn.small {
+            padding: 0.3rem 0.65rem;
+            font-size: 0.7rem;
+        }
+
+        /* ============ LISTS ============ */
+        .styled-list {
+            list-style: none;
+            padding: 0;
+        }
+        .styled-list li {
+            padding: 0.5rem 0;
+            padding-left: 1.6rem;
+            position: relative;
+            font-size: 0.9rem;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .styled-list li:last-child {
+            border-bottom: none;
+        }
+        .styled-list li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+        .styled-list li strong {
+            color: var(--primary);
+        }
+
+        /* ============ COLLEGE CARDS ============ */
+        .college-card {
+            background: #fafbfc;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1rem 1.3rem;
+            margin-bottom: 0.7rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            transition: var(--transition);
+        }
+        .college-card:hover {
+            box-shadow: var(--shadow-md);
+            border-color: #cbd5e1;
+        }
+        .college-info h4 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        .college-info span {
+            font-size: 0.75rem;
+            color: var(--text-light);
+        }
+        .college-tag {
+            font-size: 0.68rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 50px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+        .college-tag.cs {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+        .college-tag.volume {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        .college-tag.premium {
+            background: #ede9fe;
+            color: #5b21b6;
+        }
+
+        /* ============ STRATEGY SECTION ============ */
+        .strategy-box {
+            background: linear-gradient(135deg, #fefce8 0%, #fffbeb 100%);
+            border: 2px solid #fde68a;
+            border-radius: var(--radius-lg);
+            padding: 1.5rem 1.8rem;
+            margin: 1.2rem 0;
+        }
+        .strategy-box h4 {
+            color: #92400e;
+            font-weight: 700;
+            margin-bottom: 0.6rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .strategy-box p {
+            font-size: 0.9rem;
+            color: #78350f;
+        }
+
+        /* ============ TIMELINE ============ */
+        .timeline {
+            position: relative;
+            padding-left: 2rem;
+            margin: 1rem 0;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--accent), var(--info));
+            border-radius: 10px;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -2.3rem;
+            top: 0.3rem;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 3px solid #fff;
+            box-shadow: var(--shadow-sm);
+            z-index: 1;
+        }
+        .timeline-item h4 {
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.2rem;
+        }
+        .timeline-item p {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        /* ============ FOOTER ============ */
+        .report-footer {
+            background: #0f2b45;
+            color: rgba(255, 255, 255, 0.7);
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.78rem;
+            letter-spacing: 0.5px;
+            margin-top: 2rem;
+        }
+
+        /* ============ RESPONSIVE ============ */
+        @media (max-width: 900px) {
+            .hero-left h1 {
+                font-size: 1.6rem;
+            }
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-right {
+                justify-content: center;
+            }
+            .tab-nav li button {
+                padding: 0.6rem 0.8rem;
+                font-size: 0.75rem;
+                gap: 0.3rem;
+            }
+            .card {
+                padding: 1.2rem;
+            }
+            .comparison-table {
+                font-size: 0.72rem;
+            }
+            .comparison-table thead th,
+            .comparison-table tbody td {
+                padding: 0.5rem 0.6rem;
+            }
+            .metrics-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            }
+            .rent-bar-label {
+                width: 80px;
+                font-size: 0.7rem;
+            }
+        }
+        @media (max-width: 600px) {
+            .hero {
+                padding: 1.5rem 1rem;
+            }
+            .hero-left h1 {
+                font-size: 1.3rem;
+            }
+            .tab-nav {
+                gap: 0;
+            }
+            .tab-nav li button {
+                padding: 0.5rem 0.6rem;
+                font-size: 0.7rem;
+            }
+            .card {
+                padding: 1rem;
+            }
+        }
+
+        /* ============ PRINT ============ */
+        @media print {
+            body {
+                background: #fff;
+            }
+            .tab-nav-wrapper {
+                position: static;
+                box-shadow: none;
+            }
+            .card {
+                box-shadow: none;
+                border: 1px solid #ccc;
+                break-inside: avoid;
+            }
+            .hero {
+                background: #1a3a5c !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            #loading-screen {
+                display: none !important;
+            }
+        }
+
+        /* ============ TOOLTIP ============ */
+        .tooltip-trigger {
+            cursor: help;
+            border-bottom: 1px dotted var(--text-light);
+            position: relative;
+        }
+        .tooltip-trigger:hover::after {
+            content: attr(data-tooltip);
+            position: absolute;
+            bottom: 120%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1f2937;
+            color: #fff;
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            white-space: nowrap;
+            z-index: 10;
+            pointer-events: none;
+        }
+
+        .highlight-box {
+            background: #f0fdf4;
+            border-left: 4px solid #10b981;
+            padding: 1rem 1.4rem;
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            margin: 1rem 0;
+            font-weight: 500;
+            color: #065f46;
+        }
+        .warning-box {
+            background: #fff7ed;
+            border-left: 4px solid #f97316;
+            padding: 1rem 1.4rem;
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            margin: 1rem 0;
+            color: #9a3412;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-logo">INNOVATION COMPUTER ACADEMY</div>
+        <div class="loader-bar-track"><div class="loader-bar-fill"></div></div>
+    </div>
+
+    <!-- Hero Header -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-left">
+                <span class="badge"><i class="fas fa-chart-line"></i> Confidential Report</span>
+                <h1>Expansion Feasibility:<br><span>Pune vs PCMC</span> — 2026</h1>
+                <p class="subtitle">Comprehensive Location Canvassing & Strategic Analysis for Innovation Computer Academy, Satara</p>
+            </div>
+            <div class="hero-right">
+                <div class="hero-stat"><div class="num">25K+</div><div class="lbl">Tech Students in PCMC</div></div>
+                <div class="hero-stat"><div class="num">₹50–90</div><div class="lbl">Rent/sq.ft PCMC</div></div>
+                <div class="hero-stat"><div class="num">₹80–150</div><div class="lbl">Rent/sq.ft Pune</div></div>
+                <div class="hero-stat"><div class="num">200</div><div class="lbl">Seat Capacity</div></div>
+            </div>
+        </div>
+    </header>
+    <div class="confidential-strip">Prepared: July 2026 &nbsp;|&nbsp; For Internal Use Only &nbsp;|&nbsp; Innovation Computer Academy</div>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Tab Navigation -->
+        <div class="tab-nav-wrapper">
+            <ul class="tab-nav" role="tablist">
+                <li><button class="active" data-tab="tab-summary" role="tab"><i class="fas fa-clipboard-check"></i> Executive Summary</button></li>
+                <li><button data-tab="tab-locations" role="tab"><i class="fas fa-map-marker-alt"></i> Location Analysis <span class="tab-badge">MAPS</span></button></li>
+                <li><button data-tab="tab-rent" role="tab"><i class="fas fa-rupee-sign"></i> Rent & Infrastructure</button></li>
+                <li><button data-tab="tab-colleges" role="tab"><i class="fas fa-graduation-cap"></i> College Ecosystem</button></li>
+                <li><button data-tab="tab-strategy" role="tab"><i class="fas fa-lightbulb"></i> Market Strategy</button></li>
+                <li><button data-tab="tab-action" role="tab"><i class="fas fa-tasks"></i> Action Plan</button></li>
+            </ul>
+        </div>
+
+        <!-- Tab Panels -->
+        <div class="tab-content-wrapper">
+
+            <!-- TAB 1: Executive Summary -->
+            <div class="tab-panel active" id="tab-summary">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-amber"><i class="fas fa-star"></i></span>
+                        <h3>Strategic Verdict: PCMC First, Pune Later</h3>
+                        <span class="tag tag-recommended">RECOMMENDED</span>
+                    </div>
+                    <p style="font-size:1rem;margin-bottom:1rem;">For a new branch aiming to build a <strong>strong, cost-efficient footprint quickly</strong>, <span style="color:#0ea5e9;font-weight:700;">PCMC (Akurdi/Nigdi/Chinchwad)</span> offers superior ROI — direct pipeline from the massive PCET ecosystem, lower real estate costs (₹50–90/sq.ft.), and proximity to both students and Hinjewadi IT professionals. Pune city core (Kothrud/Deccan) demands 40–100% higher rent with more entrenched competition.</p>
+                    <div class="highlight-box">
+                        <strong>✓ Primary Recommendation:</strong> Open Phase-1 in <strong>PCMC – Nigdi/Chinchwad belt</strong> targeting 3,000–4,000 sq.ft. at ≤₹55/sq.ft. Phase-2: Evaluate Pune city (Kothrud) after 18 months once brand equity is established.
+                    </div>
+                </div>
+
+                <!-- Quick Comparison Table -->
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-blue"><i class="fas fa-balance-scale"></i></span>
+                        <h3>Quick Comparison: PCMC vs Pune City</h3>
+                    </div>
+                    <div style="overflow-x:auto;">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr><th>Parameter</th><th style="background:#0ea5e9;">PCMC (Akurdi / Nigdi / Chinchwad)</th><th style="background:#8b5cf6;">Pune Core (Kothrud / Deccan / Viman Nagar)</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Student Base</strong></td>
+                                    <td>High density — diploma/polytechnic & mass-market engineering students (>25,000 tech students)</td>
+                                    <td>Higher concentration of premium, autonomous college students (~18,000 tech students)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Corporate Connectivity</strong></td>
+                                    <td class="highlight-cell"><span class="winner-dot pcmc"></span>Proximity to <strong>Hinjewadi IT Park</strong> (Phase 1,2,3), Talawade IT Park, Chikhali MIDC</td>
+                                    <td>Closer to Kharadi, Magarpatta IT hubs; Deccan is not a prime tech-office zone</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Rent (₹/sq.ft./mo)</strong></td>
+                                    <td class="highlight-cell"><span class="winner-dot pcmc"></span><strong>₹50 – ₹90</strong> (Super Built-up)</td>
+                                    <td>₹80 – ₹150+ (Super Built-up) — <strong>40–100% higher</strong></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Monthly Rent (3,500 sq.ft.)</strong></td>
+                                    <td class="highlight-cell"><span class="winner-dot pcmc"></span><strong>₹1.5L – ₹2.5L</strong></td>
+                                    <td>₹2.6L – ₹4.2L+</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Deposit</strong></td>
+                                    <td>6–10 months security deposit</td>
+                                    <td>6–10 months security deposit (higher absolute value)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Competition</strong></td>
+                                    <td class="highlight-cell"><span class="winner-dot pcmc"></span><strong>Moderate</strong> — few organised IT training brands; emerging/growth market</td>
+                                    <td>High saturation — incumbent giants (NIIT, Seed Infotech, Aptech centres on FC Road)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Target Mix</strong></td>
+                                    <td>70% students, 30% working professionals</td>
+                                    <td>60% students, 40% working professionals</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Scalability</strong></td>
+                                    <td class="highlight-cell"><span class="winner-dot pcmc"></span>Easy to add 2nd centre in Hinjewadi/Wakad</td>
+                                    <td>Expansion within city is costlier and space-constrained</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Brand Perception</strong></td>
+                                    <td>Good — seen as upcoming education hub</td>
+                                    <td>Premium address; may attract fee-sensitive students</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Key Metrics -->
+                <div class="metrics-grid">
+                    <div class="metric-card accent-border">
+                        <div class="metric-icon">🏫</div>
+                        <div class="metric-value">25+</div>
+                        <div class="metric-label">BE/BCA/MCA Colleges in PCMC (10km radius)</div>
+                    </div>
+                    <div class="metric-card accent-border">
+                        <div class="metric-icon">👨‍🎓</div>
+                        <div class="metric-value">25,000+</div>
+                        <div class="metric-label">Tech Students in PCMC Catchment</div>
+                    </div>
+                    <div class="metric-card accent-border">
+                        <div class="metric-icon">💰</div>
+                        <div class="metric-value">₹1.5–2.1L</div>
+                        <div class="metric-label">Est. Monthly Rent (PCMC, 3,500 sq.ft.)</div>
+                    </div>
+                    <div class="metric-card accent-border">
+                        <div class="metric-icon">📈</div>
+                        <div class="metric-value">400–600</div>
+                        <div class="metric-label">Projected Year-1 Enrollments (PCMC)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: Location Analysis -->
+            <div class="tab-panel" id="tab-locations">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-teal"><i class="fas fa-map-pin"></i></span>
+                        <h3>Micro-Market Analysis — PCMC (Recommended)</h3>
+                        <span class="tag tag-recommended">PRIMARY TARGET</span>
+                    </div>
+                    <div style="overflow-x:auto;">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr><th>Micro-Market</th><th>Rent (₹/sq.ft./mo)</th><th>Key Commercial Complexes</th><th>Suitability</th><th>Map</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Nigdi / Akurdi</strong><br><small>(near PCCOE, D.Y. Patil)</small></td>
+                                    <td>₹35 – ₹55</td>
+                                    <td>Krishna Business Center, Gokul Arcade, Tulsi Complex, Orbit Mall (commercial floors)</td>
+                                    <td>⭐⭐⭐⭐⭐<br><small>Very close to student hostels/colleges; lowest rent</small></td>
+                                    <td><a href="https://www.google.com/maps/search/Krishna+Business+Center,+Sector+26,+Nigdi,+PCMC" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-map-marker-alt"></i> View</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Chinchwad Station / Empire Estate</strong></td>
+                                    <td>₹45 – ₹65</td>
+                                    <td>Empire Estate, Westgate, Sapna Building, Shrinath Plaza</td>
+                                    <td>⭐⭐⭐⭐⭐<br><small>Excellent connectivity (highway, train, Metro); high footfall</small></td>
+                                    <td><a href="https://www.google.com/maps/search/Empire+Estate,+Chinchwad+Station,+PCMC" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-map-marker-alt"></i> View</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Pimpri</strong><br><small>(near Pimpri Chowk)</small></td>
+                                    <td>₹40 – ₹60</td>
+                                    <td>Pimpri Market commercial offices, Fortune Estate, Sterling Plaza</td>
+                                    <td>⭐⭐⭐⭐<br><small>Good mix of students & working professionals</small></td>
+                                    <td><a href="https://www.google.com/maps/search/Pimpri+Chowk+commercial+offices,+PCMC" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-map-marker-alt"></i> View</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Ravet / Mukai Chowk</strong></td>
+                                    <td>₹30 – ₹50</td>
+                                    <td>Nyati Empyrean, Ravet Road complexes, new commercial buildings</td>
+                                    <td>⭐⭐⭐⭐<br><small>Emerging area; close to PCCOE&R, new colleges</small></td>
+                                    <td><a href="https://www.google.com/maps/search/Nyati+Empyrean,+Ravet,+PCMC" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-map-marker-alt"></i> View</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Tathawade</strong><br><small>(border with Hinjewadi)</small></td>
+                                    <td>₹45 – ₹70</td>
+                                    <td>Westend Plaza, Xion Mall (office spaces), Anmol Pride</td>
+                                    <td>⭐⭐⭐⭐<br><small>Caters to Hinjewadi IT employees & Tathawade colleges; rent slightly higher</small></td>
+                                    <td><a href="https://www.google.com/maps/search/Westend+Plaza,+Tathawade,+PCMC" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-map-marker-alt"></i> View</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-purple"><i class="fas fa-building"></i></span>
+                        <h3>Micro-Market Analysis — Pune City Core</h3>
+                        <span class="tag tag-premium">PREMIUM / PHASE-2</span>
+                    </div>
+                    <div style="overflow-x:auto;">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr><th>Micro-Market</th><th>Rent (₹/sq.ft./mo)</th><th>Key Commercial Complexes</th><th>Remarks</th><th>Map</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Kothrud / Karve Nagar</strong><br><small>(near MIT-WPU)</small></td>
+                                    <td>₹65 – ₹90</td>
+                                    <td>Alankar Place, Paud Road commercial, Anchor Mall offices</td>
+                                    <td>Very high student density; older buildings, limited parking</td>
+                                    <td><a href="https://www.google.com/maps/search/Alankar+Place,+Karve+Nagar,+Pune" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-map-marker-alt"></i> View</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Deccan / FC Road / JM Road</strong></td>
+                                    <td>₹100 – ₹150</td>
+                                    <td>Westend Center, Bhosale Heights, Kalpataru Arcade, Deccan Plaza</td>
+                                    <td>Highest visibility but highest rent; mostly smaller office units</td>
+                                    <td><a href="https://www.google.com/maps/search/Bhosale+Heights,+FC+Road,+Pune" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-map-marker-alt"></i> View</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Shivajinagar</strong><br><small>(near COEP)</small></td>
+                                    <td>₹80 – ₹120</td>
+                                    <td>Business Bay, Nucleus Mall offices, Aurora Towers</td>
+                                    <td>Slightly more corporate; good connectivity</td>
+                                    <td><a href="https://www.google.com/maps/search/Business+Bay,+Shivajinagar,+Pune" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-map-marker-alt"></i> View</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Viman Nagar / Kharadi</strong></td>
+                                    <td>₹75 – ₹110</td>
+                                    <td>Phoenix Mall offices, Business Avenue, Cerebrum IT Park</td>
+                                    <td>More corporate/IT professional crowd; limited college catchment</td>
+                                    <td><a href="https://www.google.com/maps/search/Phoenix+Market+City+office,+Viman+Nagar,+Pune" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-map-marker-alt"></i> View</a></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Hinjewadi Phase 2/3</strong></td>
+                                    <td>₹50 – ₹75</td>
+                                    <td>Blue Ridge, Embassy Tech Zone, Megapolis Sunway</td>
+                                    <td>IT employee target; distance from main engineering colleges</td>
+                                    <td><a href="https://www.google.com/maps/search/Blue+Ridge,+Hinjewadi+Phase+2,+Pune" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-map-marker-alt"></i> View</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Rent Visual Bar Comparison -->
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-rose"><i class="fas fa-chart-bar"></i></span>
+                        <h3>Rent Comparison Visual (₹/sq.ft./month) — 3,500 sq.ft. Space</h3>
+                    </div>
+                    <div class="rent-bar-container">
+                        <div class="rent-bar-row">
+                            <span class="rent-bar-label">Nigdi (PCMC)</span>
+                            <div class="rent-bar-track"><div class="rent-bar-fill pcmc-fill" style="width:33%;">₹45</div></div>
+                        </div>
+                        <div class="rent-bar-row">
+                            <span class="rent-bar-label">Chinchwad (PCMC)</span>
+                            <div class="rent-bar-track"><div class="rent-bar-fill pcmc-fill" style="width:40%;">₹55</div></div>
+                        </div>
+                        <div class="rent-bar-row">
+                            <span class="rent-bar-label">Tathawade (PCMC)</span>
+                            <div class="rent-bar-track"><div class="rent-bar-fill pcmc-fill" style="width:47%;">₹60</div></div>
+                        </div>
+                        <div class="rent-bar-row">
+                            <span class="rent-bar-label">Kothrud (Pune)</span>
+                            <div class="rent-bar-track"><div class="rent-bar-fill pune-fill" style="width:58%;">₹75</div></div>
+                        </div>
+                        <div class="rent-bar-row">
+                            <span class="rent-bar-label">Shivajinagar (Pune)</span>
+                            <div class="rent-bar-track"><div class="rent-bar-fill pune-fill" style="width:73%;">₹100</div></div>
+                        </div>
+                        <div class="rent-bar-row">
+                            <span class="rent-bar-label">FC Road (Pune)</span>
+                            <div class="rent-bar-track"><div class="rent-bar-fill pune-fill" style="width:92%;">₹140</div></div>
+                        </div>
+                    </div>
+                    <p style="font-size:0.78rem;color:var(--text-light);margin-top:0.5rem;">* Bars represent relative rent levels. Percentages are approximate visual indicators. Actual rents as of July 2026 market survey.</p>
+                </div>
+            </div>
+
+            <!-- TAB 3: Rent & Infrastructure -->
+            <div class="tab-panel" id="tab-rent">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-blue"><i class="fas fa-warehouse"></i></span>
+                        <h3>Space Requirements — 200-Student Capacity</h3>
+                    </div>
+                    <p>To accommodate <strong>200 students</strong>, the facility must be a fully functional training ecosystem — not just a single room. The breakdown below ensures optimal space utilisation:</p>
+                    <div style="overflow-x:auto;">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr><th>Area / Zone</th><th>Carpet Area (sq.ft.)</th><th>Purpose</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><strong>Main Training Hall</strong></td><td>~1,500 – 2,000</td><td>Tiered/classroom seating for ~100–120 pax per batch (200 total capacity across 2 batches or one large hall)</td></tr>
+                                <tr><td><strong>Lab / Secondary Classroom</strong></td><td>~400 – 500</td><td>25–30 seater practical lab for hands-on coding/projects</td></tr>
+                                <tr><td><strong>Reception & Counselling</strong></td><td>~300</td><td>Front desk, waiting area, 1–2 counselling cabins for walk-in inquiries</td></tr>
+                                <tr><td><strong>Server / Admin / Faculty Room</strong></td><td>~300 – 400</td><td>Server rack, admin desk, faculty workspace, pantry</td></tr>
+                                <tr><td><strong>Washrooms & Circulation</strong></td><td>~200 – 300</td><td>As per building norms</td></tr>
+                                <tr style="background:#fefce8;font-weight:700;"><td><strong>TOTAL CARPET AREA</strong></td><td><strong>~2,200 – 2,800 sq.ft.</strong></td><td></td></tr>
+                                <tr style="background:#f0fdf4;font-weight:700;"><td><strong>Super Built-up (1.3–1.4x)</strong></td><td><strong>~3,000 – 4,000 sq.ft.</strong></td><td>Target for property search</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-amber"><i class="fas fa-calculator"></i></span>
+                        <h3>Rental Estimations & Financial Planning (2026 Trends)</h3>
+                    </div>
+                    <div class="metrics-grid">
+                        <div class="metric-card accent-border">
+                            <div class="metric-icon">🏢</div>
+                            <div class="metric-value">₹1.3L–2.5L</div>
+                            <div class="metric-label">Monthly Rent — PCMC (3,500 sq.ft. @ ₹50–90/sq.ft.)</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">🏙️</div>
+                            <div class="metric-value">₹2.6L–4.2L</div>
+                            <div class="metric-label">Monthly Rent — Pune Core (3,500 sq.ft. @ ₹80–150/sq.ft.)</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">💳</div>
+                            <div class="metric-value">₹8–15/sq.ft.</div>
+                            <div class="metric-label">Maintenance Charges (additional per month)</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">🔐</div>
+                            <div class="metric-value">6–10 Months</div>
+                            <div class="metric-label">Security Deposit Required</div>
+                        </div>
+                    </div>
+                    <div class="warning-box">
+                        <strong>⚠️ Pro-Tip:</strong> Focus on <strong>"Semi-furnished" or "Plug-and-Play"</strong> offices to save on immediate CAPEX. A bare shell space requires an additional investment of <strong>₹800–₹1,200 per sq.ft.</strong> for interiors (false ceiling, electricals, HVAC, flooring). This could add ₹25–35 lakh in upfront costs.
+                    </div>
+                    <div class="highlight-box">
+                        <strong>💡 Financial Buffer Recommendation:</strong> Ensure the client maintains a <strong>6-month operational runway</strong> (rent + marketing + salaries) before expecting break-even from student fees. For PCMC, this translates to approximately ₹18–22 lakh in reserves.
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-green"><i class="fas fa-check-circle"></i></span>
+                        <h3>Infrastructure Checklist for 200-Student Setup</h3>
+                    </div>
+                    <ul class="styled-list">
+                        <li><strong>24×7 Power Backup</strong> — essential for uninterrupted lab sessions</li>
+                        <li><strong>Parking for 15+ two-wheelers</strong> — critical for student convenience in PCMC</li>
+                        <li><strong>Fire NOC Compliance</strong> — mandatory for large student gatherings</li>
+                        <li><strong>Lift Capacity</strong> — adequate for peak batch-change traffic (200 students)</li>
+                        <li><strong>High-Speed Internet</strong> — leased line (minimum 100 Mbps) for cloud labs</li>
+                        <li><strong>Air Conditioning</strong> — split/ducted AC for main hall; capacity for 200 occupants</li>
+                        <li><strong>CCTV & Security</strong> — reception area, classrooms, and entry/exit points</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- TAB 4: College Ecosystem -->
+            <div class="tab-panel" id="tab-colleges">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-teal"><i class="fas fa-school"></i></span>
+                        <h3>PCMC Hub — Target Colleges for Partnership</h3>
+                        <span class="tag tag-recommended">PRIMARY FOCUS</span>
+                    </div>
+                    <p style="margin-bottom:1rem;">These institutions form the core student pipeline. <strong>Proximity to these colleges directly drives walk-in admissions.</strong></p>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>Pimpri Chinchwad College of Engineering (PCCOE), Nigdi</h4>
+                            <span>~3,500 students | CS/IT powerhouse | Major placement recruitment hub</span>
+                        </div>
+                        <div>
+                            <span class="college-tag cs">CS/IT Focus</span>
+                            <a href="https://www.google.com/maps/search/PCCOE,+Nigdi,+PCMC" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>Dr. D.Y. Patil College of Engineering, Akurdi</h4>
+                            <span>~4,000 students | Large-scale volume training | Critical for mass enrollment</span>
+                        </div>
+                        <div>
+                            <span class="college-tag volume">High Volume</span>
+                            <a href="https://www.google.com/maps/search/DY+Patil+College+of+Engineering,+Akurdi,+PCMC" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>Dr. D.Y. Patil Institute of Technology, Pimpri</h4>
+                            <span>~3,000 students | Strong engineering & IT streams</span>
+                        </div>
+                        <div>
+                            <span class="college-tag cs">CS/IT Focus</span>
+                            <a href="https://www.google.com/maps/search/DY+Patil+Institute+of+Technology,+Pimpri,+PCMC" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>Pimpri Chinchwad Polytechnic (PCP)</h4>
+                            <span>Excellent pipeline for entry-level tech courses | Diploma-to-degree bridge students</span>
+                        </div>
+                        <div>
+                            <span class="college-tag volume">Entry-Level Pipeline</span>
+                            <a href="https://www.google.com/maps/search/Pimpri+Chinchwad+Polytechnic,+PCMC" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>Prof. Ramkrishna More Arts, Commerce & Science College</h4>
+                            <span>Strong catchment for BCA/MCA students | Local reputation</span>
+                        </div>
+                        <div>
+                            <span class="college-tag cs">BCA/MCA</span>
+                            <a href="https://www.google.com/maps/search/Prof+Ramkrishna+More+College,+PCMC" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>MIT Academy of Engineering, Alandi</h4>
+                            <span>~2,500 students | ~12 km from Nigdi | Accessible via highway</span>
+                        </div>
+                        <div>
+                            <span class="college-tag cs">Engineering</span>
+                            <a href="https://www.google.com/maps/search/MIT+Academy+of+Engineering,+Alandi,+Pune" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>Indira College of Commerce & Science, Tathawade</h4>
+                            <span>BCA/MCA programs | Growing student base in Tathawade area</span>
+                        </div>
+                        <div>
+                            <span class="college-tag cs">BCA/MCA</span>
+                            <a href="https://www.google.com/maps/search/Indira+College,+Tathawade,+Pune" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-purple"><i class="fas fa-university"></i></span>
+                        <h3>Pune Hub — Premium Target Colleges (Phase-2 Consideration)</h3>
+                        <span class="tag tag-premium">PREMIUM TIER</span>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>Pune Institute of Computer Technology (PICT)</h4>
+                            <span>"Gold Standard" for software talent | Elite CS/IT recruitment</span>
+                        </div>
+                        <div>
+                            <span class="college-tag premium">Premium</span>
+                            <a href="https://www.google.com/maps/search/PICT,+Pune" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>MIT World Peace University (MIT-WPU), Kothrud</h4>
+                            <span>15,000+ students | BE/BCA/MCA | Premium audience for high-end certifications</span>
+                        </div>
+                        <div>
+                            <span class="college-tag premium">Large + Premium</span>
+                            <a href="https://www.google.com/maps/search/MIT+WPU,+Kothrud,+Pune" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>Vishwakarma Institute of Information Technology (VIIT)</h4>
+                            <span>Strong technical focus | Well-regarded engineering college</span>
+                        </div>
+                        <div>
+                            <span class="college-tag cs">CS/IT Focus</span>
+                            <a href="https://www.google.com/maps/search/VIIT,+Pune" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>Cummins College of Engineering for Women</h4>
+                            <span>Excellent for specialized Women-in-Tech outreach programs</span>
+                        </div>
+                        <div>
+                            <span class="college-tag premium">Niche / Women-in-Tech</span>
+                            <a href="https://www.google.com/maps/search/Cummins+College+of+Engineering,+Pune" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                    <div class="college-card">
+                        <div class="college-info">
+                            <h4>COEP Technological University, Shivajinagar</h4>
+                            <span>~3,500 students | Elite government institution | Brand association value</span>
+                        </div>
+                        <div>
+                            <span class="college-tag premium">Elite</span>
+                            <a href="https://www.google.com/maps/search/COEP,+Shivajinagar,+Pune" target="_blank" rel="noopener" class="map-link-btn small" style="margin-left:0.4rem;"><i class="fas fa-map-marker-alt"></i> Map</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 5: Market Strategy -->
+            <div class="tab-panel" id="tab-strategy">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-amber"><i class="fas fa-bullseye"></i></span>
+                        <h3>Canvassing & Market Entry Strategy — "Trust-Based Penetration"</h3>
+                    </div>
+                    <p style="margin-bottom:1rem;">Since Innovation Computer Academy is bringing an <strong>established Satara-based model</strong> to the Pune/PCMC market, the focus must be on <strong>trust-based penetration</strong> rather than mass marketing alone.</p>
+                </div>
+
+                <div class="strategy-box">
+                    <h4><i class="fas fa-link"></i> 1. The "Bridge Course" Strategy</h4>
+                    <p>Don't just sell courses — sell <strong>"Industry Readiness."</strong> Pitch the institute to local colleges as a bridge between their theoretical syllabus and the corporate requirements of companies like <strong>Wipro, HCL, Accenture, TCS, and Infosys</strong>. Offer customized 4–6 week bridge modules that align with specific college placement calendars.</p>
+                </div>
+
+                <div class="strategy-box">
+                    <h4><i class="fas fa-briefcase"></i> 2. Placement-Driven Marketing</h4>
+                    <p>In the PCMC/Pune market, students are <strong>obsessed with placement statistics.</strong> Leverage your corporate relations expertise to host <strong>"Guest Lectures"</strong> and <strong>"Industry Insights"</strong> sessions inside target colleges <em>before the branch even launches</em>. This creates brand equity and positions Innovation Academy as a placement enabler, not just a training center.</p>
+                </div>
+
+                <div class="strategy-box">
+                    <h4><i class="fas fa-mobile-alt"></i> 3. Digital-Physical Hybrid Campaign</h4>
+                    <p>Launch a <strong>geo-targeted social media campaign</strong> (Instagram Reels + LinkedIn) specifically for students within a <strong>5 km radius</strong> of the chosen location. Use Marathi-language content (leveraging your digital content experience) to connect with local diploma and engineering students authentically. Combine with physical flyer distribution at college gates and hostel areas.</p>
+                </div>
+
+                <div class="strategy-box">
+                    <h4><i class="fas fa-handshake"></i> 4. "Placement Readiness Drive" — Day-1 Activation</h4>
+                    <p>Immediately upon branch opening, organize a <strong>"Placement Readiness Drive"</strong> — a free 2-day workshop on resume building, aptitude prep, and mock interviews. This will drive <strong>immediate footfall</strong> of job-seeking final-year students and create a database of prospective enrollments for paid courses.</p>
+                </div>
+
+                <div class="strategy-box">
+                    <h4><i class="fas fa-building"></i> 5. Corporate Tie-Ups with Hinjewadi IT Park</h4>
+                    <p>Since PCMC is adjacent to Hinjewadi, establish partnerships with mid-size IT/ITeS companies for <strong>employee upskilling programs</strong> and <strong>campus-to-corporate pipelines</strong>. This dual revenue stream (student + corporate) significantly de-risks the business model.</p>
+                </div>
+            </div>
+
+            <!-- TAB 6: Action Plan -->
+            <div class="tab-panel" id="tab-action">
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-green"><i class="fas fa-road"></i></span>
+                        <h3>Phased Rollout Roadmap</h3>
+                    </div>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h4>Phase 1 (Immediate — Q3 2026): PCMC Launch</h4>
+                            <p>Open in <strong>Nigdi/Chinchwad belt</strong>. Scout 3,200–3,800 sq.ft. carpet in Krishna Business Center or Empire Estate. Target rent ≤₹55/sq.ft. Negotiate 3-year lock-in with 5% escalation cap. Capital expenditure: ₹25–35 lakh for interiors. <a href="https://www.google.com/maps/search/commercial+property+for+rent,+Nigdi,+PCMC" target="_blank" rel="noopener" class="map-link-btn small"><i class="fas fa-search"></i> Search Properties</a></p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Phase 2 (Pre-Launch — 30 Days Before Opening): Campus Connect</h4>
+                            <p>Conduct <strong>"Demand Mapping" surveys</strong> at PCCOE, D.Y. Patil, Indira College. Speak to 20–30 students/faculty per college. Gauge current struggles: coding skills, soft skills, or job access. Use insights to tailor course offerings. Host 3–4 guest lectures inside target colleges.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Phase 3 (Launch Month): Placement Readiness Drive</h4>
+                            <p>2-day free workshop. Collect 500+ student contacts. Convert 15–20% into paid enrollments within 60 days. Run geo-targeted Instagram/LinkedIn ads (5 km radius).</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Phase 4 (Month 6–12): Stabilization & Corporate Tie-Ups</h4>
+                            <p>Target 400–600 total enrollments across courses. Establish 3–5 corporate partnerships in Hinjewadi. Evaluate break-even trajectory.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Phase 5 (Month 18+): Evaluate Pune City Expansion</h4>
+                            <p>If PCMC branch achieves >70% capacity utilization and brand recognition grows, evaluate a smaller satellite centre in <strong>Kothrud (near MIT-WPU)</strong> or a 50-seater in <strong>Hinjewadi</strong> for working professionals.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-blue"><i class="fas fa-list-ol"></i></span>
+                        <h3>Immediate Next Steps — Action Checklist</h3>
+                    </div>
+                    <ul class="styled-list">
+                        <li><strong>Shortlist 3 Properties:</strong> One in Akurdi (PCMC) and two in Chinchwad/Nigdi. Arrange site visits with a local commercial broker (e.g., Property PCMC, Square Yards).</li>
+                        <li><strong>Verify Amenities:</strong> 24-hour power backup, parking for 15+ two-wheelers, fire NOC, lift capacity, internet feasibility.</li>
+                        <li><strong>Negotiate Lease Terms:</strong> Lock-in period of 3 years with 5% annual escalation cap. Request 2-month rent-free period for interior fit-out.</li>
+                        <li><strong>Conduct Physical Foot-Traffic Survey:</strong> Count foot traffic outside shortlisted buildings during college hours (8–11 AM and 3–6 PM) for 3 consecutive days to validate student movement.</li>
+                        <li><strong>Competition Mapping:</strong> Document the nearest 10 IT training institutes — their course fees, batch sizes, Google ratings — to position Innovation Academy's USP clearly.</li>
+                        <li><strong>Financial Buffer Confirmation:</strong> Ensure 6-month operational runway (₹18–22 lakh for PCMC) is secured before signing lease.</li>
+                        <li><strong>Legal Due Diligence:</strong> Verify property title, building completion certificate, and commercial usage permits.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <span class="icon-circle icon-rose"><i class="fas fa-exclamation-triangle"></i></span>
+                        <h3>Risk Factors & Mitigation</h3>
+                    </div>
+                    <div style="overflow-x:auto;">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr><th>Risk</th><th>Likelihood</th><th>Impact</th><th>Mitigation</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Higher-than-expected competition response</td>
+                                    <td>Medium</td>
+                                    <td>Moderate</td>
+                                    <td>Differentiate via placement-track-record and personalized mentorship; avoid price wars</td>
+                                </tr>
+                                <tr>
+                                    <td>Delayed break-even due to slow admissions</td>
+                                    <td>Medium</td>
+                                    <td>High</td>
+                                    <td>Maintain 6-month cash reserve; pre-sell courses during pre-launch phase</td>
+                                </tr>
+                                <tr>
+                                    <td>Space constraint for 200-student peak loads</td>
+                                    <td>Low</td>
+                                    <td>Moderate</td>
+                                    <td>Stagger batch timings; verify floor plate capacity during property visit</td>
+                                </tr>
+                                <tr>
+                                    <td>Regulatory/compliance issues</td>
+                                    <td>Low</td>
+                                    <td>High</td>
+                                    <td>Engage local legal advisor for fire NOC, shop & establishment license, GST registration</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /tab-content-wrapper -->
+    </div><!-- /main-container -->
+
+    <!-- Footer -->
+    <footer class="report-footer">
+        <p><strong>Innovation Computer Academy</strong> — Confidential Expansion Feasibility Report | Prepared: July 2026</p>
+        <p style="margin-top:0.3rem;font-size:0.7rem;">All rental figures are indicative market rates. Professional site survey & legal due diligence recommended before leasing.</p>
+        <p style="margin-top:0.3rem;font-size:0.7rem;">© 2026 Innovation Computer Academy, Satara. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        (function() {
+            // Loading screen
+            const loadingScreen = document.getElementById('loading-screen');
+            window.addEventListener('load', () => {
+                setTimeout(() => {
+                    loadingScreen.classList.add('hidden');
+                }, 800);
+            });
+            // Fallback: hide after 3 seconds even if load event is slow
+            setTimeout(() => {
+                if (!loadingScreen.classList.contains('hidden')) {
+                    loadingScreen.classList.add('hidden');
+                }
+            }, 3000);
+
+            // Tab functionality
+            const tabButtons = document.querySelectorAll('.tab-nav li button');
+            const tabPanels = document.querySelectorAll('.tab-panel');
+
+            function activateTab(tabId) {
+                // Deactivate all
+                tabButtons.forEach(btn => btn.classList.remove('active'));
+                tabPanels.forEach(panel => panel.classList.remove('active'));
+                // Activate selected
+                const targetBtn = document.querySelector(`[data-tab="${tabId}"]`);
+                const targetPanel = document.getElementById(tabId);
+                if (targetBtn) targetBtn.classList.add('active');
+                if (targetPanel) targetPanel.classList.add('active');
+                // Scroll tab into view if needed
+                if (targetBtn) {
+                    targetBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+                }
+                // Update URL hash
+                if (history.pushState) {
+                    history.pushState(null, null, '#' + tabId);
+                }
+            }
+
+            tabButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const tabId = btn.getAttribute('data-tab');
+                    activateTab(tabId);
+                });
+            });
+
+            // Handle URL hash on load
+            const hash = window.location.hash.replace('#', '');
+            if (hash && document.getElementById(hash)) {
+                activateTab(hash);
+            }
+
+            // Handle browser back/forward
+            window.addEventListener('hashchange', () => {
+                const newHash = window.location.hash.replace('#', '');
+                if (newHash && document.getElementById(newHash)) {
+                    activateTab(newHash);
+                }
+            });
+
+            // Animate rent bars on scroll into view
+            const rentBars = document.querySelectorAll('.rent-bar-fill');
+            const observerOptions = { threshold: 0.3 };
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.transition = 'width 1s ease';
+                        // Re-trigger width by briefly removing and re-adding
+                        const currentWidth = entry.target.style.width;
+                        entry.target.style.width = '0%';
+                        setTimeout(() => {
+                            entry.target.style.width = currentWidth;
+                        }, 50);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            rentBars.forEach(bar => observer.observe(bar));
+
+            console.log('%c📊 Innovation Computer Academy — Expansion Report Ready %c| %cPCMC Recommended %c🚀',
+                'font-weight:bold;font-size:14px;color:#1a3a5c;',
+                '',
+                'color:#0ea5e9;font-weight:bold;',
+                '');
+            console.log('%cAll Google Maps links are embedded throughout the report tabs.',
+                'color:#5a6c7d;font-style:italic;');
+            console.log('%cNavigate using the tabs above to explore: Summary | Locations | Rent | Colleges | Strategy | Action Plan',
+                'color:#e8a817;font-weight:500;');
+        })();
+    </script>
+</body>
+</html>
